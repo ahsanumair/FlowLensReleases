@@ -89,7 +89,7 @@ Download and run **`FlowLens-Setup-v1.0.0-x64.exe`**. The self-contained install
 
 | File | Size | SHA-256 |
 | :--- | :--- | :--- |
-| `FlowLens-Setup-v1.0.0-x64.exe` | 49.0 MB (`51,428,352` bytes) | `5237B48B3102D372351F718CAB80538E5B1F9BB64F6103AEEBF09FED3C551A64` |
+| `FlowLens-Setup-v1.0.0-x64.exe` | 49.1 MB (`51,445,760` bytes) | `A2D2744C0D82547291C7E0F63B1C0A35FC8B56349A36D3B9D10A5F61C6CCE064` |
 
 Verify in PowerShell:
 ```powershell
